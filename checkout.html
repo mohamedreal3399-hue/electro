@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<!-- Team: Electro Team | Page: Checkout | Built by: Student 4 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout | Electro Store</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+<a class="logo" href="index.html">Electro<span>Store</span></a>
+<nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="catalogue.html">Catalogue</a></li><li><a href="cart.html" aria-current="page">Cart</a></li><li><a href="login.html">Login</a></li><li><a href="about.html">About</a></li></ul></nav>
+</header>
+<main>
+<section class="wrap detail"><div>
+<h1>Checkout</h1>
+<form action="confirmation.html" method="get" class="form">
+<div class="field"><label for="fullname">Full name</label><input id="fullname" name="fullname" type="text" required></div>
+<div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" required pattern='01[0-9]{{9}}'></div>
+<div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+<div class="field"><label for="address">Address</label><input id="address" name="address" type="text" required></div>
+<div class="field"><label for="city">City</label><input id="city" name="city" type="text" required></div>
+<fieldset><legend>Delivery</legend>
+<label><input type="radio" name="delivery" value="standard" checked> Standard, 3 to 5 days (50 EGP)</label>
+<label><input type="radio" name="delivery" value="express"> Express, 1 to 2 days (120 EGP)</label></fieldset>
+<fieldset><legend>Payment</legend>
+<label><input type="radio" name="payment" value="cod" checked> Cash on delivery</label>
+<label><input type="radio" name="payment" value="card"> Card</label></fieldset>
+<button type="submit">Place order</button></form></div>
+<aside class="summary"><h2>Order summary</h2><ul><li>Samsung Galaxy A55 x 1<span>18,000 EGP</span></li><li>AirPods Pro x 2<span>22,000 EGP</span></li>
+<li>Subtotal<span>40,000 EGP</span></li><li>Standard delivery<span>50 EGP</span></li><li class="total">Total<span>40,050 EGP</span></li></ul>
+<p class="note">The total shows standard delivery. Express adds 70 EGP.</p></aside></section>
+</main>
+<footer class="site-footer">
+<div>
+<p class="foot-title">Electro Store</p>
+<p>Phones, laptops, headphones and tablets with a one-year warranty.</p>
+</div>
+<div>
+<p class="foot-title">Contact</p>
+<p>12 Tahrir Street, Giza, Egypt<br>Phone: 0100 000 0000<br>Email: hello@electrostore.example</p>
+</div>
+<div>
+<p class="foot-title">Useful links</p>
+<ul><li><a href="catalogue.html">Catalogue</a></li><li><a href="about.html">About and warranty</a></li><li><a href="register.html">Create account</a></li></ul>
+</div>
+<p class="copy">&copy; 2026 Electro Store. All rights reserved.</p>
+</footer>
+</body>
+</html>

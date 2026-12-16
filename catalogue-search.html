@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<!-- Team: Electro Team | Page: Search results page | Built by: Student 2 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search results | Electro Store</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+<a class="logo" href="index.html">Electro<span>Store</span></a>
+<nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="catalogue.html" aria-current="page">Catalogue</a></li><li><a href="cart.html">Cart</a></li><li><a href="login.html">Login</a></li><li><a href="about.html">About</a></li></ul></nav>
+</header>
+<main>
+<section class="wrap"><h1>Search results</h1><p class="lead">Results for the word &quot;samsung&quot;.</p><section class="controls" aria-label="Search, filter and sort">
+<form action="catalogue-search.html" method="get" role="search">
+<label for="q">Search products</label>
+<input id="q" name="q" type="search" value="samsung" placeholder="Try: samsung">
+<button type="submit">Search</button>
+</form>
+<form action="catalogue-category.html" method="get">
+<label for="category">Category</label>
+<select id="category" name="category"><option value="" selected>All categories</option><option value="Smartphones">Smartphones</option><option value="Laptops">Laptops</option><option value="Headphones">Headphones</option><option value="Tablets">Tablets</option></select>
+<label for="avail">Availability</label>
+<select id="avail" name="avail"><option value="">Any</option><option value="in">In stock</option><option value="low">Low stock</option></select>
+<button type="submit">Filter</button>
+</form>
+<p class="sort">Sort by:
+<a href="catalogue.html" aria-current="true">Name A to Z</a>
+<a href="catalogue-price.html">Price low to high</a></p>
+</section><p class="count">2 products</p><div class="grid"><article class="card">
+<a href="product-01.html"><figure><img src="images/product-01.svg" alt="Samsung Galaxy A55 smartphone" width="300" height="300"></figure></a>
+<div class="card-body">
+<p class="cat">Smartphones</p>
+<h3><a href="product-01.html">Samsung Galaxy A55</a></h3>
+<p>Big AMOLED screen and a battery that lasts all day.</p>
+<p class="price">18,000 EGP</p>
+<a class="btn" href="product-01.html">View details</a>
+</div>
+</article><article class="card">
+<a href="product-07.html"><figure><img src="images/product-07.svg" alt="Samsung Tablet tablet" width="300" height="300"></figure></a>
+<div class="card-body">
+<p class="cat">Tablets</p>
+<h3><a href="product-07.html">Samsung Tablet</a></h3>
+<p>A large screen for reading, video and note taking.</p>
+<p class="price">15,000 EGP</p>
+<a class="btn" href="product-07.html">View details</a>
+</div>
+</article></div></section>
+</main>
+<footer class="site-footer">
+<div>
+<p class="foot-title">Electro Store</p>
+<p>Phones, laptops, headphones and tablets with a one-year warranty.</p>
+</div>
+<div>
+<p class="foot-title">Contact</p>
+<p>12 Tahrir Street, Giza, Egypt<br>Phone: 0100 000 0000<br>Email: hello@electrostore.example</p>
+</div>
+<div>
+<p class="foot-title">Useful links</p>
+<ul><li><a href="catalogue.html">Catalogue</a></li><li><a href="about.html">About and warranty</a></li><li><a href="register.html">Create account</a></li></ul>
+</div>
+<p class="copy">&copy; 2026 Electro Store. All rights reserved.</p>
+</footer>
+</body>
+</html>

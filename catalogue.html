@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<!-- Team: Electro Team | Page: Full catalogue | Built by: Student 2 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catalogue | Electro Store</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+<a class="logo" href="index.html">Electro<span>Store</span></a>
+<nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="catalogue.html" aria-current="page">Catalogue</a></li><li><a href="cart.html">Cart</a></li><li><a href="login.html">Login</a></li><li><a href="about.html">About</a></li></ul></nav>
+</header>
+<main>
+<section class="wrap"><h1>Catalogue</h1><p class="lead">All eight products, sorted by name.</p><section class="controls" aria-label="Search, filter and sort">
+<form action="catalogue-search.html" method="get" role="search">
+<label for="q">Search products</label>
+<input id="q" name="q" type="search" value="" placeholder="Try: samsung">
+<button type="submit">Search</button>
+</form>
+<form action="catalogue-category.html" method="get">
+<label for="category">Category</label>
+<select id="category" name="category"><option value="" selected>All categories</option><option value="Smartphones">Smartphones</option><option value="Laptops">Laptops</option><option value="Headphones">Headphones</option><option value="Tablets">Tablets</option></select>
+<label for="avail">Availability</label>
+<select id="avail" name="avail"><option value="">Any</option><option value="in">In stock</option><option value="low">Low stock</option></select>
+<button type="submit">Filter</button>
+</form>
+<p class="sort">Sort by:
+<a href="catalogue.html" aria-current="true">Name A to Z</a>
+<a href="catalogue-price.html">Price low to high</a></p>
+</section><p class="count">8 products</p><div class="grid"><article class="card">
+<a href="product-05.html"><figure><img src="images/product-05.svg" alt="AirPods Pro earbuds" width="300" height="300"></figure></a>
+<div class="card-body">
+<p class="cat">Headphones</p>
+<h3><a href="product-05.html">AirPods Pro</a></h3>
+<p>Wireless earbuds with active noise cancellation.</p>
+<p class="price">11,000 EGP</p>
+<a class="btn" href="product-05.html">View details</a>
+</div>
+</article><article class="card">
+<a href="product-08.html"><figure><img src="images/product-08.svg" alt="Apple iPad tablet" width="300" height="300"></figure></a>
+<div class="card-body">
+<p class="cat">Tablets</p>
+<h3><a href="product-08.html">Apple iPad</a></h3>
+<p>A bright, fast tablet for study, drawing and play.</p>
+<p class="price">26,000 EGP</p>
+<a class="btn" href="product-08.html">View details</a>
+</div>
+</article><article class="card">
+<a href="product-04.html"><figure><img src="images/product-04.svg" alt="Dell Inspiron laptop" width="300" height="300"></figure></a>
+<div class="card-body">
+<p class="cat">Laptops</p>
+<h3><a href="product-04.html">Dell Inspiron</a></h3>
+<p>A solid everyday laptop with a comfortable keyboard.</p>
+<p class="price">28,000 EGP</p>
+<a class="btn" href="product-04.html">View details</a>
+</div>
+</article><article class="card">
+<a href="product-03.html"><figure><img src="images/product-03.svg" alt="HP Pavilion Laptop laptop" width="300" height="300"></figure></a>
+<div class="card-body">
+<p class="cat">Laptops</p>
+<h3><a href="product-03.html">HP Pavilion Laptop</a></h3>
+<p>A reliable 15.6-inch laptop for study and daily work.</p>
+<p class="price">32,000 EGP</p>
+<a class="btn" href="product-03.html">View details</a>
+</div>
+</article><article class="card">
+<a href="product-01.html"><figure><img src="images/product-01.svg" alt="Samsung Galaxy A55 smartphone" width="300" height="300"></figure></a>
+<div class="card-body">
+<p class="cat">Smartphones</p>
+<h3><a href="product-01.html">Samsung Galaxy A55</a></h3>
+<p>Big AMOLED screen and a battery that lasts all day.</p>
+<p class="price">18,000 EGP</p>
+<a class="btn" href="product-01.html">View details</a>
+</div>
+</article><article class="card">
+<a href="product-07.html"><figure><img src="images/product-07.svg" alt="Samsung Tablet tablet" width="300" height="300"></figure></a>
+<div class="card-body">
+<p class="cat">Tablets</p>
+<h3><a href="product-07.html">Samsung Tablet</a></h3>
+<p>A large screen for reading, video and note taking.</p>
+<p class="price">15,000 EGP</p>
+<a class="btn" href="product-07.html">View details</a>
+</div>
+</article><article class="card">
+<a href="product-06.html"><figure><img src="images/product-06.svg" alt="Sony Headphones over-ear headphones" width="300" height="300"></figure></a>
+<div class="card-body">
+<p class="cat">Headphones</p>
+<h3><a href="product-06.html">Sony Headphones</a></h3>
+<p>Over-ear wireless headphones with deep, clear sound.</p>
+<p class="price">7,500 EGP</p>
+<a class="btn" href="product-06.html">View details</a>
+</div>
+</article><article class="card">
+<a href="product-02.html"><figure><img src="images/product-02.svg" alt="iPhone 15 smartphone" width="300" height="300"></figure></a>
+<div class="card-body">
+<p class="cat">Smartphones</p>
+<h3><a href="product-02.html">iPhone 15</a></h3>
+<p>Fast A16 chip, 48 MP camera and USB-C charging.</p>
+<p class="price">35,000 EGP</p>
+<a class="btn" href="product-02.html">View details</a>
+</div>
+</article></div></section>
+</main>
+<footer class="site-footer">
+<div>
+<p class="foot-title">Electro Store</p>
+<p>Phones, laptops, headphones and tablets with a one-year warranty.</p>
+</div>
+<div>
+<p class="foot-title">Contact</p>
+<p>12 Tahrir Street, Giza, Egypt<br>Phone: 0100 000 0000<br>Email: hello@electrostore.example</p>
+</div>
+<div>
+<p class="foot-title">Useful links</p>
+<ul><li><a href="catalogue.html">Catalogue</a></li><li><a href="about.html">About and warranty</a></li><li><a href="register.html">Create account</a></li></ul>
+</div>
+<p class="copy">&copy; 2026 Electro Store. All rights reserved.</p>
+</footer>
+</body>
+</html>
